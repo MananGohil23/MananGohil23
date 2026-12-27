@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Manan Gohil — AI, data and the web, built to be used.">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1b1a17" opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <!-- paper sheet -->
+  <rect width="1200" height="340" fill="#f3ead6"/>
+  <rect width="1200" height="340" fill="url(#dots)"/>
+  <rect x="9" y="9" width="1182" height="322" rx="14" fill="none" stroke="#1b1a17" stroke-width="6"/>
+
+  <!-- corner accents -->
+  <path d="M9 9h190l-52 52H9z" fill="#e4572e"/>
+  <path d="M1191 331H1040l44-44h107z" fill="#2e5eaa"/>
+
+  <!-- top kicker -->
+  <text x="64" y="82" font-family="'Courier New', Courier, monospace" font-weight="700" font-size="15" letter-spacing="2.6" fill="#2e5eaa">MUMBAI, IN  ·  CSE (DATA SCIENCE) @ DJSCE</text>
+
+  <!-- name -->
+  <text x="58" y="190" font-family="Impact, 'Arial Black', sans-serif" font-size="116" letter-spacing="1" fill="#1b1a17">MANAN <tspan fill="#e4572e">GOHIL</tspan></text>
+
+  <!-- scribble underline -->
+  <path d="M468 207c70-13 140 9 210-4 38-7 80-8 118-1" fill="none" stroke="#2e5eaa" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- tagline -->
+  <text x="64" y="256" font-family="'Segoe Script', 'Comic Sans MS', cursive" font-size="30" fill="#4a463d">AI, data &amp; the web — built to be used.</text>
+
+  <!-- stat pills -->
+  <g font-family="'Courier New', Courier, monospace" font-weight="700" font-size="13.5" letter-spacing="0.6">
+    <rect x="64" y="284" width="212" height="34" rx="8" fill="#2e5eaa" stroke="#1b1a17" stroke-width="3"/>
+    <text x="170" y="306" text-anchor="middle" fill="#f3ead6">CSE · DATA SCIENCE</text>
+
+    <rect x="290" y="284" width="128" height="34" rx="8" fill="#f2a541" stroke="#1b1a17" stroke-width="3"/>
+    <text x="354" y="306" text-anchor="middle" fill="#1b1a17">CGPA 9.83</text>
+
+    <rect x="432" y="284" width="228" height="34" rx="8" fill="#17a398" stroke="#1b1a17" stroke-width="3"/>
+    <text x="546" y="306" text-anchor="middle" fill="#f3ead6">OPEN TO INTERNSHIPS</text>
+  </g>
+
+  <!-- doodle stars -->
+  <path d="M868 54l8 23 24 1-19 15 7 24-20-14-21 14 8-24-19-15 24-1z" fill="#e4572e" stroke="#1b1a17" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M858 294l5 14 15 1-12 9 5 15-13-9-13 9 5-15-12-9 15-1z" fill="#17a398" stroke="#1b1a17" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- sticker card -->
+  <g transform="translate(944 70) rotate(-4)">
+    <rect x="0" y="0" width="228" height="198" rx="10" fill="#1b1a17"/>
+    <path d="M-14-10l82-5-4 30-82 5z" fill="#f2a541" opacity="0.9" stroke="#1b1a17" stroke-width="2"/>
+    <text x="30" y="74" font-family="Impact, 'Arial Black', sans-serif" font-size="48" fill="#f3ead6">BUILD.</text>
+    <text x="30" y="126" font-family="Impact, 'Arial Black', sans-serif" font-size="48" fill="#f2a541">BREAK.</text>
+    <text x="30" y="178" font-family="Impact, 'Arial Black', sans-serif" font-size="40" fill="#e4572e">REBUILD.</text>
+    <path d="M186 34l5 13 13 1-10 8 3 13-11-7-11 7 4-13-10-8 13-1z" fill="#f3ead6"/>
+  </g>
+</svg>
