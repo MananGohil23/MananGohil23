@@ -7,7 +7,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-e4572e?style=for-the-badge&logo=vercel&logoColor=f3ead6)](https://portfolio-brown-zeta-80.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2e5eaa?style=for-the-badge&logo=linkedin&logoColor=f3ead6)](https://linkedin.com/in/manan-gohil)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2e5eaa?style=for-the-badge&logo=linkedin&logoColor=f3ead6)](https://www.linkedin.com/in/manangohil2357/)
 [![GitHub](https://img.shields.io/badge/GitHub-1b1a17?style=for-the-badge&logo=github&logoColor=f3ead6)](https://github.com/MananGohil23)
 [![X](https://img.shields.io/badge/X-1b1a17?style=for-the-badge&logo=x&logoColor=f3ead6)](https://x.com/MananGohil19)
 [![Email](https://img.shields.io/badge/Email-f2a541?style=for-the-badge&logo=gmail&logoColor=1b1a17)](mailto:manangohil2357@gmail.com)
