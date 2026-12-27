@@ -124,12 +124,17 @@ I'm a **Computer Science (Data Science)** student in Mumbai who likes turning me
 ## 📈 GitHub pulse
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MananGohil23&show_icons=true&include_all_commits=true&hide_border=true&title_color=e4572e&icon_color=2e5eaa&text_color=1b1a17&bg_color=f3ead6&ring_color=17a398" alt="Manan's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MananGohil23&layout=compact&langs_count=8&hide_border=true&title_color=e4572e&text_color=1b1a17&bg_color=f3ead6" alt="Top languages" />
+  <img src="./assets/stats.svg" alt="GitHub stats: 24 public repos, 19 stars, 6 languages, 8 followers" width="100%" />
 </div>
+
+<br/>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=MananGohil23&hide_border=true&background=F3EAD6&border=1B1A17&stroke=1B1A17&ring=E4572E&fire=F2A541&currStreakNum=1B1A17&currStreakLabel=2E5EAA&sideNums=1B1A17&sideLabels=2E5EAA&dates=4A463D" alt="GitHub streak" width="70%" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MananGohil23&bg_color=f3ead6&color=1b1a17&line=e4572e&point=2e5eaa&area=true&area_color=f2a541&hide_border=true&custom_title=Contribution%20graph" alt="Contribution activity graph" width="100%" />
 </div>
 
 ---
