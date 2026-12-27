@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2e5eaa?style=for-the-badge&logo=linkedin&logoColor=f3ead6)](https://www.linkedin.com/in/manangohil2357/)
 [![GitHub](https://img.shields.io/badge/GitHub-1b1a17?style=for-the-badge&logo=github&logoColor=f3ead6)](https://github.com/MananGohil23)
 [![X](https://img.shields.io/badge/X-1b1a17?style=for-the-badge&logo=x&logoColor=f3ead6)](https://x.com/MananGohil19)
-[![Email](https://img.shields.io/badge/Email-f2a541?style=for-the-badge&logo=gmail&logoColor=1b1a17)](mailto:manangohil2357@gmail.com)
+[![Email](https://img.shields.io/badge/Email-f2a541?style=for-the-badge&logo=gmail&logoColor=1b1a17)](https://mail.google.com/mail/?view=cm&fs=1&to=manangohil2357@gmail.com)
 
 </div>
 
@@ -143,7 +143,7 @@ I'm a **Computer Science (Data Science)** student in Mumbai who likes turning me
 
 ### Let's build something
 
-[Portfolio](https://portfolio-brown-zeta-80.vercel.app/) · [LinkedIn](https://linkedin.com/in/manan-gohil) · [X](https://x.com/MananGohil19) · [Email](mailto:manangohil2357@gmail.com)
+[Portfolio](https://portfolio-brown-zeta-80.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/manangohil2357/) · [X](https://x.com/MananGohil19) · [Email](https://mail.google.com/mail/?view=cm&fs=1&to=manangohil2357@gmail.com)
 
 <sub><i>"Turning messy problems into things people can actually use."</i></sub>
 
